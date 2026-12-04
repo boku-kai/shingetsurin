@@ -1,0 +1,31 @@
+{
+ "id": "w299",
+ "repo": "shingetsurin",
+ "repository": "https://github.com/boku-kai/shingetsurin",
+ "title": "心月輪",
+ "writer": "良寛",
+ "script": "行書・草書",
+ "era": "江戸後期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ryokan_SHINGETSURIN.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ryokan_SHINGETSURIN.JPG",
+   "width": 470,
+   "height": 437,
+   "license": "Public domain",
+   "artist": "Ryōkan published by SANSEIDO",
+   "credit": "SANSEIDO CO.,SYOEN, VOL2.No.11, 1938, November 1st",
+   "description": "Calligraphy by Ryōkan, engraving on wood. Diameter 42.4cm, Niigata, Japan",
+   "date": "19th century 1938 published"
+  }
+ ],
+ "books": []
+}
